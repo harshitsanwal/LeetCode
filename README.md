@@ -108,6 +108,7 @@ This repository helps me:
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
 | [0066-plus-one](https://github.com/harshitsanwal/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/harshitsanwal/LeetCode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/harshitsanwal/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -160,4 +161,12 @@ This repository helps me:
 | ------- |
 | [0922-sort-array-by-parity-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshitsanwal/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
+## Greedy
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
