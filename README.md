@@ -111,6 +111,7 @@ This repository helps me:
 | ------- |
 | [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/harshitsanwal/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/harshitsanwal/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/harshitsanwal/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/harshitsanwal/LeetCode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/harshitsanwal/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -172,10 +173,12 @@ This repository helps me:
 | ------- |
 | [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/harshitsanwal/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/harshitsanwal/LeetCode/tree/master/0055-jump-game) |
 ## Greedy
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/harshitsanwal/LeetCode/tree/master/0055-jump-game) |
 ## Divide and Conquer
 |  |
 | ------- |
