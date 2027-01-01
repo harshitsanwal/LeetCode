@@ -114,6 +114,7 @@ This repository helps me:
 | [0053-maximum-subarray](https://github.com/harshitsanwal/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/harshitsanwal/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/harshitsanwal/LeetCode/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/harshitsanwal/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0189-rotate-array](https://github.com/harshitsanwal/LeetCode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/harshitsanwal/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/harshitsanwal/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -192,9 +193,14 @@ This repository helps me:
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshitsanwal/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/harshitsanwal/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0278-first-bad-version](https://github.com/harshitsanwal/LeetCode/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/harshitsanwal/LeetCode/tree/master/0278-first-bad-version) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/harshitsanwal/LeetCode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
