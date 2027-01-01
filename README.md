@@ -187,4 +187,12 @@ This repository helps me:
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshitsanwal/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/harshitsanwal/LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/harshitsanwal/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
