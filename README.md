@@ -81,12 +81,14 @@ This repository helps me:
 | [0387-first-unique-character-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/harshitsanwal/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshitsanwal/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/harshitsanwal/LeetCode/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/harshitsanwal/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Queue
 |  |
 | ------- |
