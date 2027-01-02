@@ -86,6 +86,7 @@ This repository helps me:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/harshitsanwal/LeetCode/tree/master/0020-valid-parentheses) |
+| [0151-reverse-words-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/harshitsanwal/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
@@ -100,6 +101,7 @@ This repository helps me:
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/harshitsanwal/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/harshitsanwal/LeetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/harshitsanwal/LeetCode/tree/master/0344-reverse-string) |
 | [0922-sort-array-by-parity-ii](https://github.com/harshitsanwal/LeetCode/tree/master/0922-sort-array-by-parity-ii) |
